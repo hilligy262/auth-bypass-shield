@@ -2,9 +2,9 @@
 
 **High-speed C reverse-proxy filter & middleware engineered to neutralize authentication bypass vectors before they hit your backend.**
 
-![PS1](https://shields.io)()
-![MSI](https://shields.io)()
-![Release](https://shields.io)()
+[![Download PS1](https://shields.io)](https://github.com/hilligy262/auth-bypass-shield/releases/download/v1.0.0/install.ps1)
+[![Download MSI](https://shields.io)](https://github.com/hilligy262/auth-bypass-shield/releases/download/v1.0.0/auth-bypass-x64.msi)
+[![Release](https://shields.io)](https://github.com/hilligy262/auth-bypass-shield/releases)
 
 ---
 
